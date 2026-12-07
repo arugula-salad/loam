@@ -12,7 +12,7 @@
     },
     {
       "name": "e2b-fountain",
-      "image": "ghcr.io/arugula-salad/loam-e2b-fountain@sha256:1edc1e3c4ee416c3b90696b06021c12dfb0835d2574c7422f757ce8e7fe7a7ce",
+      "image": "ghcr.io/arugula-salad/loam-e2b-fountain@sha256:ba1ad4f65449af53515cc4f17194654e3727cf28172d00bddafdf6e403593344",
       "resources": {"cpus": 2, "memory_mib": 4096, "disk_gib": 20}
     }
   ]
